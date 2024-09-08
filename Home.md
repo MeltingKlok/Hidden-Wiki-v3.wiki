@@ -1,0 +1,4 @@
+Welcome to the Hidden-Wiki-v3 wiki!
+So I'm A noob to most of this, and I know there are many more like me who are therapy for unfiltered information, people that are tires of the filtered search engines, and being told how and who we can communicate with. I've discovered the start of a beautiful path. This path of enlightenment is the beginning of my journey and I want to share it with whomever is willing to read this. The first step is "The Hidden Wiki v3" Discover what's really out there in the world. Chat with people, find your place, gain the knowledge you didn't know was available, buy some illicit products, whatever interests you have, explore them FREELY!!
+****
+http://zqktlwiuavvvqqt4ybvgvi7tyo4hjl5xgfuvpdf6otjiycgwqbym2qad.onion/
